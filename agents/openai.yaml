@@ -1,0 +1,6 @@
+interface:
+  display_name: "逐页一致性PPT生图（v2）"
+  short_description: "一页只出一张图；锁定论文内容、章节与字体风格，可选整套PPTX打包"
+  default_prompt: "Use $slide-image-deck to create exactly the requested slide image, grounded in my source and matching the last approved slide's style. Show it inline without extra PNG/PPTX links unless I request files."
+policy:
+  allow_implicit_invocation: true

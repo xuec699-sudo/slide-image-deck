@@ -1,0 +1,35 @@
+{
+  "version": "2.0",
+  "deck_title": "示例：某连锁服务企业营销策略研究",
+  "page_number": 12,
+  "total_pages": 16,
+  "document_section": "4.2",
+  "slide_title": "4.2 营销策略存在的问题",
+  "navigation_active": "现状分析",
+  "source_file": "使用时替换为当前用户明确指定的论文或报告文件名",
+  "source_sections": ["4.2.1", "4.2.2", "4.2.3", "4.2.4"],
+  "framework": "4Ps",
+  "forbidden_terms": ["7Ps", "STP", "虚构价格", "未经来源支持的增长率"],
+  "output_mode": "single-inline",
+  "requested_image_count": 1,
+  "aspect_ratio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "layout": "grid-2x2",
+  "content_blocks": [
+    {"heading": "产品方面", "bullets": ["服务项目组合较集中", "直营与加盟门店的品牌及服务标准不一致"], "source_section": "4.2.1"},
+    {"heading": "价格方面", "bullets": ["门店价格管理不够统一", "会员服务权益差异化不足"], "source_section": "4.2.2"},
+    {"heading": "渠道方面", "bullets": ["线上营销渠道建设不足", "异业合作及新客户来源拓展有限"], "source_section": "4.2.3"},
+    {"heading": "促销方面", "bullets": ["低价体验与套餐折扣使用较多", "客户推荐及活动管理机制不完善"], "source_section": "4.2.4"}
+  ],
+  "visual_lock": {
+    "reference_image": "项目内最后一张用户确认的幻灯片图（如果有）",
+    "palette": {"navy": "#122A4A", "teal": "#0C7D83", "teal_dark": "#045563", "light": "#F2FBFD", "gold": "#D7B779", "white": "#FFFFFF"},
+    "chinese_font_style": "宋体式标题与清晰的中文正文字体，以用户确认页面为准",
+    "header_style": "顶部深青绿品牌区、右侧导航条",
+    "footer_style": "浅蓝与青绿色波浪，右下角页码",
+    "page_number_style": "第 12 / 16 页",
+    "decorative_motif": "适度的白色花朵元素，不抢正文"
+  },
+  "source_lock_note": "这是示例brief，不代表任何用户论文的自动事实。使用前必须逐项比对用户当前文件。"
+}
